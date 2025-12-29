@@ -20,7 +20,7 @@ const Portfolio: React.FC = () => {
   };
 
   return (
-    <section id="portfolio" className="py-24 bg-slate-900 relative">
+    <section id="portfolio" className="py-24 bg-slate-900 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-end mb-12">
           <motion.div
@@ -109,7 +109,7 @@ const Portfolio: React.FC = () => {
               onClick={handleStartProject}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="px-8 py-3 bg-purple-600/20 hover:bg-purple-600/30 text-purple-300 border border-purple-500/50 rounded-full transition-all cursor-pointer"
+              className="px-8 py-3 bg-purple-600/20 hover:bg-purple-600 text-purple-300 hover:text-white border border-purple-500/50 hover:border-purple-400 rounded-full transition-all duration-300 shadow-[0_0_0_rgba(147,51,234,0)] hover:shadow-[0_0_25px_rgba(147,51,234,0.4)] cursor-pointer inline-block"
             >
               Start Your Project With Us
             </motion.a>

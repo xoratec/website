@@ -75,7 +75,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
 ];
 
 export const COMPANY_INFO = {
-  email: 'info@xoratec.com',
-  phone: '+1-123-456-7890',
+  email: 'sales@xoratec.com',
+  phone: '+44 7521501205',
   address: '101 Innovation Blvd, Tech City, TC 90210'
 };

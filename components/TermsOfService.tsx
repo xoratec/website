@@ -15,7 +15,7 @@ const TermsOfService: React.FC = () => {
             <FileText className="w-8 h-8 text-blue-500" />
             <h1 className="brand-font text-3xl md:text-5xl font-bold text-white">Terms of Service</h1>
           </div>
-          <p className="text-slate-400 mb-8">Last updated: October 26, 2023</p>
+          <p className="text-slate-400 mb-8">Last updated: December 15, 2025</p>
 
           <div className="prose prose-invert prose-lg max-w-none text-slate-300">
             <p className="lead text-xl text-slate-200 mb-8">
@@ -51,7 +51,7 @@ const TermsOfService: React.FC = () => {
 
             <h3 className="text-white text-xl font-bold mt-8 mb-4">5. Governing Law & Jurisdiction</h3>
             <p className="mb-4">
-              These Terms will be governed by and interpreted in accordance with the laws of the State of California, and you submit to the non-exclusive jurisdiction of the state and federal courts located in California for the resolution of any disputes.
+              These Terms will be governed by and interpreted in accordance with the laws of the United Kingdom, and you submit to the non-exclusive jurisdiction of the courts located in the United Kingdom for the resolution of any disputes.
             </p>
           </div>
         </motion.div>

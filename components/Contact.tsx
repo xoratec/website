@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Mail, Phone, MapPin, Send, ShieldCheck, AlertCircle } from 'lucide-react';
+import { Mail, Phone, Send, ShieldCheck, AlertCircle } from 'lucide-react';
 import { COMPANY_INFO, SOCIAL_LINKS } from '../constants';
 
 interface FormErrors {
@@ -138,7 +138,7 @@ const Contact: React.FC = () => {
               LET'S <span className="text-purple-500">COLLABORATE</span>
             </h2>
             <p className="text-slate-400 text-lg mb-10 leading-relaxed">
-              Ready to transform your innovation? Reach out to us for a consultation. Whether it's a new app, a game, or an online store, we're here to build it.
+              Ready to transform your ideas? Reach out to us for a consultation. Whether it's a new app, a game, or an online store, we're here to build it.
             </p>
 
             <div className="space-y-6 mb-10">
@@ -160,15 +160,6 @@ const Contact: React.FC = () => {
                 <div>
                   <h4 className="text-white font-semibold">Call Us</h4>
                   <p className="text-slate-400">{COMPANY_INFO.phone}</p>
-                </div>
-              </div>
-              <div className="flex items-start gap-4">
-                <div className="p-3 bg-slate-900 rounded-lg border border-slate-800 text-purple-400">
-                  <MapPin className="w-6 h-6" />
-                </div>
-                <div>
-                  <h4 className="text-white font-semibold">Visit Us</h4>
-                  <p className="text-slate-400">{COMPANY_INFO.address}</p>
                 </div>
               </div>
             </div>

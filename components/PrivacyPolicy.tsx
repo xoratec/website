@@ -15,7 +15,7 @@ const PrivacyPolicy: React.FC = () => {
             <Shield className="w-8 h-8 text-purple-500" />
             <h1 className="brand-font text-3xl md:text-5xl font-bold text-white">Privacy Policy</h1>
           </div>
-          <p className="text-slate-400 mb-8">Last updated: October 26, 2023</p>
+          <p className="text-slate-400 mb-8">Last updated: December 15, 2025</p>
 
           <div className="prose prose-invert prose-lg max-w-none text-slate-300">
             <p className="lead text-xl text-slate-200 mb-8">

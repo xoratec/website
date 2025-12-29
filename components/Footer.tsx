@@ -30,7 +30,7 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <span className="brand-font text-xl font-bold text-white">XORATEC</span>
             </div>
             <p className="text-slate-400 max-w-sm">
-              Transforming your innovation through premium software development, animation, and digital commerce.
+              Transforming your ideas through premium software development, animation, and digital commerce.
             </p>
           </div>
           

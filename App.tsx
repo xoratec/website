@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -13,6 +13,25 @@ import CookieConsent from './components/CookieConsent';
 
 const App: React.FC = () => {
   const [currentView, setCurrentView] = useState('home');
+
+  useEffect(() => {
+    switch (currentView) {
+      case 'home':
+        document.title = 'Xoratec | Transform Your Ideas';
+        break;
+      case 'privacy':
+        document.title = 'Privacy Policy | Xoratec';
+        break;
+      case 'terms':
+        document.title = 'Terms of Service | Xoratec';
+        break;
+      case 'cookies':
+        document.title = 'Cookie Policy | Xoratec';
+        break;
+      default:
+        document.title = 'Xoratec';
+    }
+  }, [currentView]);
 
   const handleNavigate = (view: string) => {
     setCurrentView(view);
